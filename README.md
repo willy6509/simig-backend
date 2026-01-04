@@ -237,5 +237,3 @@ php artisan view:cache
 Built with ❤️ by **SIMIG Backend Team**.
 
 ```
-
-```
